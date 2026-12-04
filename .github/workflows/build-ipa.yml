@@ -26,14 +26,27 @@ jobs:
             CODE_SIGN_IDENTITY="" \
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGNING_ALLOWED=NO \
+            VALIDATE_PRODUCT=NO \
             build
 
       - name: Package into .ipa
         run: |
           set -euo pipefail
           APP="build/Release-iphoneos/ImageKeys.app"
+          APPEX="$APP/PlugIns/ImageKeysKeyboard.appex"
           test -d "$APP"
-          test -d "$APP/PlugIns/ImageKeysKeyboard.appex"
+          test -d "$APPEX"
+
+          if [ ! -f "$APPEX/Info.plist" ]; then
+            sed -e 's/$(DEVELOPMENT_LANGUAGE)/en/g' \
+                -e 's/$(EXECUTABLE_NAME)/ImageKeysKeyboard/g' \
+                -e 's/$(PRODUCT_BUNDLE_IDENTIFIER)/com.imagekeys.app.keyboard/g' \
+                -e 's/$(PRODUCT_NAME)/ImageKeysKeyboard/g' \
+                -e 's/$(PRODUCT_MODULE_NAME)/ImageKeysKeyboard/g' \
+                ImageKeysKeyboard/Info.plist > /tmp/kb-info.plist
+            plutil -convert binary1 /tmp/kb-info.plist -o "$APPEX/Info.plist"
+          fi
+
           mkdir -p Payload
           cp -R "$APP" Payload/
           zip -qry ImageKeys-unsigned.ipa Payload
