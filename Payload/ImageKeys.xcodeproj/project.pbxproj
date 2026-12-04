@@ -1,0 +1,490 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CC0000000000000000000001 /* ImageKeysApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000001 /* ImageKeysApp.swift */; };
+		CC0000000000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000002 /* ContentView.swift */; };
+		CC0000000000000000000003 /* KeyTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000003 /* KeyTheme.swift */; };
+		CC0000000000000000000004 /* ThemeLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000004 /* ThemeLibrary.swift */; };
+		CC0000000000000000000005 /* KeycapButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000005 /* KeycapButton.swift */; };
+		CC0000000000000000000006 /* UIColorHex.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000006 /* UIColorHex.swift */; };
+		CC0000000000000000000007 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000008 /* Assets.xcassets */; };
+		CC0000000000000000000008 /* KeyboardViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000007 /* KeyboardViewController.swift */; };
+		CC0000000000000000000009 /* KeyTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000003 /* KeyTheme.swift */; };
+		CC000000000000000000000A /* ThemeLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000004 /* ThemeLibrary.swift */; };
+		CC000000000000000000000B /* KeycapButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000005 /* KeycapButton.swift */; };
+		CC000000000000000000000C /* UIColorHex.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000006 /* UIColorHex.swift */; };
+		CC0000000000000000000019 /* scream_67.wav in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000019 /* scream_67.wav */; };
+		CC000000000000000000001A /* voice_g.wav in Resources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000001A /* voice_g.wav */; };
+		CC0000000000000000000010 /* SoundBoard.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000010 /* SoundBoard.swift */; };
+		CC0000000000000000000011 /* shot1.wav in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000011 /* shot1.wav */; };
+		CC0000000000000000000012 /* shot2.wav in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000012 /* shot2.wav */; };
+		CC0000000000000000000013 /* shot3.wav in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000013 /* shot3.wav */; };
+		CC0000000000000000000014 /* powerup1.wav in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000014 /* powerup1.wav */; };
+		CC0000000000000000000015 /* powerup2.wav in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000015 /* powerup2.wav */; };
+		CC0000000000000000000016 /* enter.wav in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000016 /* enter.wav */; };
+		CC0000000000000000000017 /* switch_blue.wav in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000017 /* switch_blue.wav */; };
+		CC0000000000000000000018 /* switch_red.wav in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000018 /* switch_red.wav */; };
+		CC000000000000000000000D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000008 /* Assets.xcassets */; };
+		CC000000000000000000000E /* ImageKeysKeyboard.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = AA000000000000000000000C /* ImageKeysKeyboard.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		FF0000000000000000000002 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EE0000000000000000000003 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EE0000000000000000000002;
+			remoteInfo = ImageKeysKeyboard;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		DD0000000000000000000004 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				CC000000000000000000000E /* ImageKeysKeyboard.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		AA0000000000000000000001 /* ImageKeysApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageKeysApp.swift; sourceTree = "<group>"; };
+		AA0000000000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000003 /* KeyTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyTheme.swift; sourceTree = "<group>"; };
+		AA0000000000000000000004 /* ThemeLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeLibrary.swift; sourceTree = "<group>"; };
+		AA0000000000000000000005 /* KeycapButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeycapButton.swift; sourceTree = "<group>"; };
+		AA0000000000000000000006 /* UIColorHex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIColorHex.swift; sourceTree = "<group>"; };
+		AA0000000000000000000007 /* KeyboardViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardViewController.swift; sourceTree = "<group>"; };
+		AA0000000000000000000008 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AA0000000000000000000009 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA000000000000000000000A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA0000000000000000000019 /* scream_67.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = scream_67.wav; sourceTree = "<group>"; };
+		AA000000000000000000001A /* voice_g.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = voice_g.wav; sourceTree = "<group>"; };
+		AA0000000000000000000010 /* SoundBoard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundBoard.swift; sourceTree = "<group>"; };
+		AA0000000000000000000011 /* shot1.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = shot1.wav; sourceTree = "<group>"; };
+		AA0000000000000000000012 /* shot2.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = shot2.wav; sourceTree = "<group>"; };
+		AA0000000000000000000013 /* shot3.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = shot3.wav; sourceTree = "<group>"; };
+		AA0000000000000000000014 /* powerup1.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = powerup1.wav; sourceTree = "<group>"; };
+		AA0000000000000000000015 /* powerup2.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = powerup2.wav; sourceTree = "<group>"; };
+		AA0000000000000000000016 /* enter.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = enter.wav; sourceTree = "<group>"; };
+		AA0000000000000000000017 /* switch_blue.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = switch_blue.wav; sourceTree = "<group>"; };
+		AA0000000000000000000018 /* switch_red.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = switch_red.wav; sourceTree = "<group>"; };
+		AA000000000000000000000B /* ImageKeys.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ImageKeys.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA000000000000000000000C /* ImageKeysKeyboard.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ImageKeysKeyboard.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DD0000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DD0000000000000000000006 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		BB0000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				BB0000000000000000000002 /* ImageKeys */,
+				BB0000000000000000000003 /* ImageKeysKeyboard */,
+				BB0000000000000000000004 /* Shared */,
+				BB0000000000000000000006 /* Sounds */,
+				BB0000000000000000000005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BB0000000000000000000002 /* ImageKeys */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000001 /* ImageKeysApp.swift */,
+				AA0000000000000000000002 /* ContentView.swift */,
+				AA0000000000000000000008 /* Assets.xcassets */,
+				AA0000000000000000000009 /* Info.plist */,
+			);
+			path = ImageKeys;
+			sourceTree = "<group>";
+		};
+		BB0000000000000000000003 /* ImageKeysKeyboard */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000007 /* KeyboardViewController.swift */,
+				AA000000000000000000000A /* Info.plist */,
+			);
+			path = ImageKeysKeyboard;
+			sourceTree = "<group>";
+		};
+		BB0000000000000000000004 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000003 /* KeyTheme.swift */,
+				AA0000000000000000000004 /* ThemeLibrary.swift */,
+				AA0000000000000000000005 /* KeycapButton.swift */,
+				AA0000000000000000000006 /* UIColorHex.swift */,
+				AA0000000000000000000010 /* SoundBoard.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		BB0000000000000000000006 /* Sounds */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000011 /* shot1.wav */,
+				AA0000000000000000000012 /* shot2.wav */,
+				AA0000000000000000000013 /* shot3.wav */,
+				AA0000000000000000000014 /* powerup1.wav */,
+				AA0000000000000000000015 /* powerup2.wav */,
+				AA0000000000000000000016 /* enter.wav */,
+				AA0000000000000000000017 /* switch_blue.wav */,
+				AA0000000000000000000018 /* switch_red.wav */,
+				AA0000000000000000000019 /* scream_67.wav */,
+				AA000000000000000000001A /* voice_g.wav */,
+			);
+			path = Sounds;
+			sourceTree = "<group>";
+		};
+		BB0000000000000000000005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA000000000000000000000B /* ImageKeys.app */,
+				AA000000000000000000000C /* ImageKeysKeyboard.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EE0000000000000000000001 /* ImageKeys */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F0000000000000000000002 /* Build configuration list for PBXNativeTarget "ImageKeys" */;
+			buildPhases = (
+				DD0000000000000000000001 /* Sources */,
+				DD0000000000000000000002 /* Frameworks */,
+				DD0000000000000000000003 /* Resources */,
+				DD0000000000000000000004 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FF0000000000000000000001 /* PBXTargetDependency */,
+			);
+			name = ImageKeys;
+			productName = ImageKeys;
+			productReference = AA000000000000000000000B /* ImageKeys.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EE0000000000000000000002 /* ImageKeysKeyboard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F0000000000000000000003 /* Build configuration list for PBXNativeTarget "ImageKeysKeyboard" */;
+			buildPhases = (
+				DD0000000000000000000005 /* Sources */,
+				DD0000000000000000000006 /* Frameworks */,
+				DD0000000000000000000007 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ImageKeysKeyboard;
+			productName = ImageKeysKeyboard;
+			productReference = AA000000000000000000000C /* ImageKeysKeyboard.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EE0000000000000000000003 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					EE0000000000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					EE0000000000000000000002 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = F0000000000000000000001 /* Build configuration list for PBXProject "ImageKeys" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = BB0000000000000000000001;
+			productRefGroup = BB0000000000000000000005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EE0000000000000000000001 /* ImageKeys */,
+				EE0000000000000000000002 /* ImageKeysKeyboard */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DD0000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CC0000000000000000000007 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DD0000000000000000000007 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CC000000000000000000000D /* Assets.xcassets in Resources */,
+				CC0000000000000000000011 /* shot1.wav in Resources */,
+				CC0000000000000000000012 /* shot2.wav in Resources */,
+				CC0000000000000000000013 /* shot3.wav in Resources */,
+				CC0000000000000000000014 /* powerup1.wav in Resources */,
+				CC0000000000000000000015 /* powerup2.wav in Resources */,
+				CC0000000000000000000016 /* enter.wav in Resources */,
+				CC0000000000000000000017 /* switch_blue.wav in Resources */,
+				CC0000000000000000000018 /* switch_red.wav in Resources */,
+				CC0000000000000000000019 /* scream_67.wav in Resources */,
+				CC000000000000000000001A /* voice_g.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DD0000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CC0000000000000000000001 /* ImageKeysApp.swift in Sources */,
+				CC0000000000000000000002 /* ContentView.swift in Sources */,
+				CC0000000000000000000003 /* KeyTheme.swift in Sources */,
+				CC0000000000000000000004 /* ThemeLibrary.swift in Sources */,
+				CC0000000000000000000005 /* KeycapButton.swift in Sources */,
+				CC0000000000000000000006 /* UIColorHex.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DD0000000000000000000005 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CC0000000000000000000008 /* KeyboardViewController.swift in Sources */,
+				CC0000000000000000000009 /* KeyTheme.swift in Sources */,
+				CC000000000000000000000A /* ThemeLibrary.swift in Sources */,
+				CC000000000000000000000B /* KeycapButton.swift in Sources */,
+				CC000000000000000000000C /* UIColorHex.swift in Sources */,
+				CC0000000000000000000010 /* SoundBoard.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		FF0000000000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EE0000000000000000000002 /* ImageKeysKeyboard */;
+			targetProxy = FF0000000000000000000002 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F1000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F1000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F1000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ImageKeys/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.imagekeys.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F1000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ImageKeys/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.imagekeys.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F1000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ImageKeysKeyboard/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.imagekeys.app.keyboard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F1000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ImageKeysKeyboard/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.imagekeys.app.keyboard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F0000000000000000000001 /* Build configuration list for PBXProject "ImageKeys" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1000000000000000000001 /* Debug */,
+				F1000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F0000000000000000000002 /* Build configuration list for PBXNativeTarget "ImageKeys" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1000000000000000000003 /* Debug */,
+				F1000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F0000000000000000000003 /* Build configuration list for PBXNativeTarget "ImageKeysKeyboard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1000000000000000000000005 /* Debug */,
+				F1000000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = EE0000000000000000000003 /* Project object */;
+}
